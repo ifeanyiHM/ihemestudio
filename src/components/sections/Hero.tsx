@@ -46,7 +46,7 @@ export function Hero() {
             trigger="mount"
             delay={0.15}
             segments={[
-              { text: "We build software that " },
+              { text: "Building software that " },
               { text: "scales.", className: "text-gradient" },
             ]}
             className="font-display text-white mb-6 xl3:mb-8 xl4:mb-10 leading-[1.05] tracking-tight text-[clamp(2.25rem,5vw,3.75rem)] lg:text-[clamp(2rem,5vw,2.9rem)] xl:text-[clamp(2.25rem,5vw,3.75rem)] xxl:text-[4rem] xxxl:text-[4.2rem] xl3:text-[4.5rem] xl4:text-[5.2rem] font-bold"
@@ -54,18 +54,21 @@ export function Hero() {
 
           <FadeIn delay={500}>
             <p className="max-w-[35rem] xxxl:max-w-[41rem] xl3:max-w-[43rem] xl4:max-w-[49rem] text-slate-light font-light text-[clamp(1rem,1.5vw,1.125rem)] xxxl:text-[1.3rem] xl3:text-[1.37rem] xl4:text-[1.6rem] leading-relaxed mb-10">
-              Iheme Studio is a software engineering organization based in
-              Lagos, Nigeria. We design and engineer high-performance web
-              applications, enterprise dashboards, and digital products for
-              ambitious teams.
+              Hi, I'm Ifeanyi. I design and build high-performance web apps,
+              dashboards, and digital products, from first idea to launch.
             </p>
           </FadeIn>
 
           <FadeIn delay={650}>
             <div className="flex flex-wrap items-center gap-4 mb-14">
               <Magnetic>
-                <Button href="/projects" size="lg" variant="primary">
-                  View Our Work <FiArrowRight size={16} />
+                <Button
+                  href="/projects"
+                  size="lg"
+                  variant="primary"
+                  className="lowercase"
+                >
+                  View My Work <FiArrowRight size={16} />
                 </Button>
               </Magnetic>
               <Button href="/contact" size="lg" variant="secondary">

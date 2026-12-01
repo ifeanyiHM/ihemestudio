@@ -33,8 +33,8 @@ export function CTASection() {
 
               <p className="text-slate text-base md:text-lg xxxl:text-xl xl3:text-[22px] xl4:text-[25px] max-w-lg xxxl:max-w-xl xl4:max-w-2xl leading-relaxed xl3:leading-[2rem] xl4:leading-[2.5rem]">
                 Whether you have a fully scoped product or just an idea,
-                we&apos;d love to hear about it. Let&apos;s build something
-                worth remembering.
+                I&apos;d love to hear about it. Let&apos;s build something worth
+                remembering.
               </p>
             </div>
 

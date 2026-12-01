@@ -43,7 +43,7 @@ export const FEATURED_PROJECTS: Project[] = [
     title: "1502 Properties",
     tagline: "Real estate platform that guides buyers home",
     description:
-      "A full-featured property marketplace that simplifies how people search, explore, and purchase apartments and homes. We architected a robust data layer using Supabase, with a seamless React frontend that surfaces listings with rich detail and intuitive filtering — reducing the typical property-search friction from weeks to hours.",
+      "A full-featured property marketplace that simplifies how people search, explore, and purchase apartments and homes. I architected a robust data layer using Supabase, with a seamless React frontend that surfaces listings with rich detail and intuitive filtering — reducing the typical property-search friction from weeks to hours.",
     category: "fullstack",
     type: "marketplace",
     tags: ["TypeScript", "React", "Supabase", "SCSS", "JavaScript", "MongDB"],
@@ -81,7 +81,7 @@ export const FEATURED_PROJECTS: Project[] = [
     title: "Ankora",
     tagline: "Online store for Nigerian and African traditional fabrics",
     description:
-      "A full-stack e-commerce platform for Nigerian traditional fabrics, from aso oke and adire to ankara, lace and kente. Customers browse fourteen fabric families, choose a quantity by the yard, piece or set, and pay in Naira through Paystack with no account needed. Every order gets a unique order number that customers use to track it, and transactional emails keep them updated. We also built a secure admin dashboard for managing products, categories, stock and order status.",
+      "A full-stack e-commerce platform for Nigerian traditional fabrics, from aso oke and adire to ankara, lace and kente. Customers browse fourteen fabric families, choose a quantity by the yard, piece or set, and pay in Naira through Paystack with no account needed. Every order gets a unique order number that customers use to track it, and transactional emails keep them updated. I also built a secure admin dashboard for managing products, categories, stock and order status.",
     category: "fullstack",
     type: "ecommerce",
     tags: [
@@ -104,7 +104,7 @@ export const FEATURED_PROJECTS: Project[] = [
     title: "Axign",
     tagline: "Enterprise task management for distributed teams",
     description:
-      "A comprehensive organizational operations platform built specifically for businesses. We engineered role-based access control so CEOs can create and assign tasks while employees manage progress in real time. Automated notifications, analytics dashboards, and a Storybook-documented component library replace scattered email threads with a single source of truth.",
+      "A comprehensive organizational operations platform built specifically for businesses. I engineered role-based access control so CEOs can create and assign tasks while employees manage progress in real time. Automated notifications, analytics dashboards, and a Storybook-documented component library replace scattered email threads with a single source of truth.",
     category: "fullstack",
     type: "saas",
     tags: [
@@ -151,7 +151,7 @@ export const FEATURED_PROJECTS: Project[] = [
     title: "Starsight Employee Portal",
     tagline: "Centralized HR documentation platform",
     description:
-      "A digital HR operations hub that streamlines how employees access, complete, and track internal company forms. We focused relentlessly on reducing administrative drag — giving staff a clear, organized interface that cuts time-to-completion on routine documents and gives HR teams full visibility into submission status.",
+      "A digital HR operations hub that streamlines how employees access, complete, and track internal company forms. I focused relentlessly on reducing administrative drag — giving staff a clear, organized interface that cuts time-to-completion on routine documents and gives HR teams full visibility into submission status.",
     category: "platform",
     type: "internal-tool",
     tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "JavaScript"],
@@ -166,7 +166,7 @@ export const FEATURED_PROJECTS: Project[] = [
     title: "Starsight Atlas",
     tagline: "NASA-powered environmental analytics dashboard",
     description:
-      "A modern climate and energy intelligence platform that queries the NASA POWER API in real time. Users search any global location — or use GPS — to retrieve temperature, rainfall, and solar radiation data within a custom date range. We built responsive data visualizations and intelligent location-search suggestions into a professional dashboard built for energy analysts and environmental researchers.",
+      "A modern climate and energy intelligence platform that queries the NASA POWER API in real time. Users search any global location — or use GPS — to retrieve temperature, rainfall, and solar radiation data within a custom date range. I built responsive data visualizations and intelligent location-search suggestions into a professional dashboard built for energy analysts and environmental researchers.",
     category: "dashboard",
     type: "internal-tool",
     tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "NASA API"],
@@ -208,7 +208,7 @@ export const OTHER_PROJECTS: Project[] = [
     title: "Starsight Atlas",
     tagline: "NASA-powered environmental analytics dashboard",
     description:
-      "A modern climate and energy intelligence platform that queries the NASA POWER API in real time. Users search any global location — or use GPS — to retrieve temperature, rainfall, and solar radiation data within a custom date range. We built responsive data visualizations and intelligent location-search suggestions into a professional dashboard built for energy analysts and environmental researchers.",
+      "A modern climate and energy intelligence platform that queries the NASA POWER API in real time. Users search any global location — or use GPS — to retrieve temperature, rainfall, and solar radiation data within a custom date range. I built responsive data visualizations and intelligent location-search suggestions into a professional dashboard built for energy analysts and environmental researchers.",
     category: "dashboard",
     tags: ["Next.js", "TypeScript", "Tailwind"],
     liveUrl: "https://starsight-solar.vercel.app/",
@@ -330,7 +330,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineDesktopComputer",
     title: "Frontend Engineering",
     description:
-      "We craft pixel-perfect, performance-optimized user interfaces that users love to navigate. Every component is built for accessibility, responsiveness, and long-term maintainability.",
+      "I craft pixel-perfect, performance-optimized user interfaces that users love to navigate. Every component is built for accessibility, responsiveness, and long-term maintainability.",
     deliverables: [
       "React & Next.js applications",
       "TypeScript-first codebases",
@@ -343,7 +343,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineServer",
     title: "Full-Stack Development",
     description:
-      "End-to-end product engineering — from database schema to the last pixel of UI. We own the full delivery pipeline so you get coherent, integrated systems rather than stitched-together parts.",
+      "End-to-end product engineering — from database schema to the last pixel of UI. I own the full delivery pipeline so you get coherent, integrated systems rather than stitched-together parts.",
     deliverables: [
       "Next.js full-stack applications",
       "REST API design & integration",
@@ -356,7 +356,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineSparkles",
     title: "AI & LLM Integration",
     description:
-      "We integrate modern large language models into digital products to create intelligent, useful experiences. From AI assistants and conversational interfaces to business-specific automation, we connect LLMs to your existing applications without compromising usability, security, or performance.",
+      "I integrate modern large language models into digital products to create intelligent, useful experiences. From AI assistants and conversational interfaces to business-specific automation, I connect LLMs to your existing applications without compromising usability, security, or performance.",
     deliverables: [
       "AI assistants & conversational interfaces",
       "LLM API integration & orchestration",
@@ -369,7 +369,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineChartBar",
     title: "Dashboards & Data Platforms",
     description:
-      "Complex data, made intelligible. We build analytics interfaces and operational dashboards that surface insights at a glance — giving decision-makers the context they need, instantly.",
+      "Complex data, made intelligible. I build analytics interfaces and operational dashboards that surface insights at a glance — giving decision-makers the context they need, instantly.",
     deliverables: [
       "Real-time data visualization",
       "Interactive charts & graphs",
@@ -382,7 +382,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineDeviceMobile",
     title: "Mobile App Development",
     description:
-      "Native-quality mobile experiences built with React Native. We design and engineer cross-platform apps that feel at home on iOS and Android — fast, reliable, and production-ready.",
+      "Native-quality mobile experiences built with React Native. I design and engineer cross-platform apps that feel at home on iOS and Android — fast, reliable, and production-ready.",
     deliverables: [
       "React Native applications",
       "iOS & Android deployment",
@@ -395,7 +395,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineShoppingBag",
     title: "E-commerce & Marketplaces",
     description:
-      "Revenue-focused storefronts and multi-vendor marketplaces built to convert. We handle everything from product catalogues and cart logic to payment integration and order management.",
+      "Revenue-focused storefronts and multi-vendor marketplaces built to convert. I handle everything from product catalogues and cart logic to payment integration and order management.",
     deliverables: [
       "Custom storefront development",
       "Payment gateway integration",
@@ -421,7 +421,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineRefresh",
     title: "Website Redesign",
     description:
-      "We take underperforming or outdated digital products and bring them up to modern standards — preserving what works, eliminating what doesn't, and elevating the overall experience.",
+      "I take underperforming or outdated digital products and bring them up to modern standards — preserving what works, eliminating what doesn't, and elevating the overall experience.",
     deliverables: [
       "UX audit & competitive analysis",
       "Visual identity refresh",
@@ -434,7 +434,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineColorSwatch",
     title: "Component Library & Design System",
     description:
-      "Scalable, documented UI foundations that keep teams consistent across products. We build design systems that serve as a single source of truth for both designers and engineers.",
+      "Scalable, documented UI foundations that keep teams consistent across products. I build design systems that serve as a single source of truth for both designers and engineers.",
     deliverables: [
       "Tokenized design system",
       "Reusable React component library",
@@ -447,7 +447,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineSparkles",
     title: "UI/UX Design",
     description:
-      "Design is not decoration — it is the product. We apply systematic visual thinking to produce interfaces that communicate trust, guide user behavior, and feel premium at every interaction.",
+      "Design is not decoration — it is the product. I apply systematic visual thinking to produce interfaces that communicate trust, guide user behavior, and feel premium at every interaction.",
     deliverables: [
       "Figma prototypes & wireframes",
       "Design system creation",
@@ -460,7 +460,7 @@ export const SERVICES: Service[] = [
     icon: "HiOutlineClipboardCheck",
     title: "Code Review & Audit",
     description:
-      "An independent, expert eye on your existing codebase. We identify technical debt, security vulnerabilities, and performance bottlenecks — then deliver a prioritized action plan.",
+      "An independent, expert eye on your existing codebase. I identify technical debt, security vulnerabilities, and performance bottlenecks — then deliver a prioritized action plan.",
     deliverables: [
       "Architecture & code quality review",
       "Performance & bundle analysis",

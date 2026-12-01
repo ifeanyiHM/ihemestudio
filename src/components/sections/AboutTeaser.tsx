@@ -5,7 +5,7 @@ import { FiArrowRight, FiMapPin } from "react-icons/fi";
 const VALUES = [
   {
     title: "Quality First",
-    body: "We set a high quality floor and never ship anything we wouldn't use ourselves.",
+    body: "I set a high quality floor and never ship anything I wouldn't use myself.",
   },
   {
     title: "Clarity in Code",
@@ -13,11 +13,11 @@ const VALUES = [
   },
   {
     title: "Continuous Growth",
-    body: "We stay current with evolving technologies and best practices, so you don't have to.",
+    body: "I stay current with evolving technologies and best practices, so you don't have to.",
   },
   {
     title: "Accountable Delivery",
-    body: "We set realistic timelines, communicate proactively, and hit our deadlines.",
+    body: "I set realistic timelines, communicate proactively, and hit my deadlines.",
   },
 ];
 
@@ -38,9 +38,9 @@ export function AboutTeaser() {
               </h2>
 
               <p className="text-body max-w-lg xl3:max-w-[39rem] xl4:max-w-[44rem]">
-                We are a dedicated software engineering studio that puts
-                craftsmanship at the center of everything we build. Our
-                commitment to personal growth and high standards has helped us
+                Iheme Studio is my software engineering practice, built on
+                putting craftsmanship at the center of everything I build. My
+                commitment to personal growth and high standards has helped me
                 deliver successful projects across real estate, HR tech,
                 environmental analytics, and enterprise operations.
               </p>
@@ -60,7 +60,7 @@ export function AboutTeaser() {
               </div>
 
               <Button href="/about" variant="secondary">
-                Our Story <FiArrowRight size={14} />
+                My Story <FiArrowRight size={14} />
               </Button>
             </div>
           </FadeIn>

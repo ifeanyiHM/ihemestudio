@@ -12,7 +12,7 @@ export function FeaturedProjects() {
           <SectionLabel>Selected Work</SectionLabel>
 
           <h2 className="section-heading-lg text-white font-bold leading-tight max-w-lg xxxl:max-w-xl xl3:max-w-2xl">
-            Products we&apos;ve <span className="text-gradient">shipped</span>
+            Products I&apos;ve <span className="text-gradient">shipped</span>
           </h2>
 
           <p className="text-slate xxl:text-[18px] xl3:text-[18.5px] xl4:text-[22px] leading-relaxed">

@@ -113,7 +113,7 @@ export default function AboutPage() {
               <div className="space-y-7 xxxl:space-y-9 xl3:space-y-10 xl4:space-y-12">
                 <SectionLabel>About the Studio</SectionLabel>
                 <h1 className="font-display text-display-xl xxl:text-[3.8rem] xxxl:text-display-xxl xl3:text-[4.25rem] xl4:text-[4.7rem] text-white font-bold leading-[1.05]">
-                  We engineer products{" "}
+                  Engineering digital products{" "}
                   <em className="text-gradient not-italic">with purpose.</em>
                 </h1>
                 <div className="flex items-center gap-2 text-slate-muted text-sm xxl:text-[15px] xl3:text-[17.5px] xl4:text-[20px]">
@@ -140,18 +140,17 @@ export default function AboutPage() {
             <FadeIn direction="up" delay={100}>
               <div className="space-y-5 xxxl:space-y-7 xl3:space-y-8 xl4:space-y-9 xxl:text-[17px] xxxl:text-[18px] xl3:text-[20px] xl4:text-[23px] text-slate leading-relaxed xxxl:leading-8 xl4:leading-9">
                 <p>
-                  Iheme Studio is a software engineering organization built on a
+                  Iheme Studio is my software engineering practice, built on a
                   simple belief: quality craftsmanship and relentless attention
                   to detail produce digital products that stand the test of
                   time.
                 </p>
                 <p>
-                  We are dedicated individuals based in Lagos, Nigeria, who put
-                  our hearts into everything we build. Our commitment to
-                  personal growth and high productivity has helped us
-                  successfully complete diverse projects across real estate,
-                  enterprise operations, environmental analytics, and HR
-                  technology.
+                  I'm a dedicated engineer based in Lagos, Nigeria, and I put my
+                  heart into everything I build. My commitment to personal
+                  growth and high productivity has helped me successfully
+                  complete diverse projects across real estate, enterprise
+                  operations, environmental analytics, and HR technology.
                 </p>
                 <blockquote className="relative pl-5 border-l border-teal/40">
                   <p className="font-display text-lg xxxl:text-xl xl3:text-[1.4rem] xl4:text-[1.6rem] text-white/90 italic leading-snug">
@@ -200,7 +199,7 @@ export default function AboutPage() {
             <div className="mb-16 xl4:mb-20 space-y-3">
               <SectionLabel>Technical Skills</SectionLabel>
               <h2 className="font-display text-display-md xxxl:text-[2.3rem] xl3:text-[2.5rem] xl4:text-[2.8rem] text-white font-bold">
-                Our technology stack
+                My technology stack
               </h2>
             </div>
           </FadeIn>
@@ -242,7 +241,7 @@ export default function AboutPage() {
                   Want the full picture?
                 </h3>
                 <p className="text-slate text-sm xxxl:text-[17px] xl4:text-[21px] leading-relaxed max-w-md xxxl:max-w-lg xl4:max-w-2xl">
-                  Download our resume for a complete overview of experience,
+                  Download my resume for a complete overview of experience,
                   skills, and past engagements.
                 </p>
               </div>

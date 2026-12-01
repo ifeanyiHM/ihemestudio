@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a conversation with Iheme Studio. Tell us about your project and we'll get back to you within 24 hours.",
+    "Start a conversation with Iheme Studio. Tell me about your project and I'll get back to you within 24 hours.",
 };
 
 const CONTACT_DETAILS = [
@@ -75,7 +75,7 @@ export default function ContactPage() {
                 </h1>
                 <p className="text-slate text-lg xxl:text-[19px] xxxl:text-xl xl3:text-[1.4rem] xl4:text-[1.6rem] font-light leading-relaxed xxxl:leading-8 xl3:leading-[2.3rem] xl4:leading-[2.7rem] max-w-xl xxxl:max-w-2xl xl3:max-w-3xl xl4:max-w-4xl">
                   Whether you have a fully scoped product or a rough idea worth
-                  exploring, we want to hear about it.
+                  exploring, I'd love to hear about it.
                 </p>
               </div>
 
@@ -112,7 +112,7 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <p className="text-meta mb-4">Find us online</p>
+                <p className="text-meta mb-4">Find me online</p>
                 <div className="row-inline-sm">
                   {SOCIALS.map(({ icon: Icon, href, label }) => (
                     <a
@@ -141,7 +141,7 @@ export default function ContactPage() {
                 }}
               />
               <h2 className="font-display text-white font-semibold text-lg xxxl:text-xl mb-6 relative">
-                Send us a message
+                Send a message
               </h2>
               <div className="relative">
                 <ContactForm />

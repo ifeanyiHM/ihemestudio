@@ -39,12 +39,12 @@ const PROCESS = [
   {
     step: "01",
     title: "Discovery",
-    body: "We start every engagement by understanding your goals, users, and constraints. Clear scope prevents expensive surprises.",
+    body: "I start every engagement by understanding your goals, users, and constraints. Clear scope prevents expensive surprises.",
   },
   {
     step: "02",
     title: "Architecture",
-    body: "We design the system before we build it — data models, component hierarchy, API contracts, and deployment strategy.",
+    body: "I design the system before I build it — data models, component hierarchy, API contracts, and deployment strategy.",
   },
   {
     step: "03",
@@ -139,7 +139,7 @@ export default function ServicesPage() {
           <div className="absolute -top-8 left-14 xxxl:left-16 flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/[0.08] bg-charcoal/80 backdrop-blur-sm shadow-lg whitespace-nowrap w-max">
             <span className="w-1.5 h-1.5 rounded-full bg-teal animate-pulse" />
             <span className="text-2xs font-mono text-slate-muted uppercase tracking-widest">
-              Our Process
+              My Process
             </span>
           </div>
         </div>
@@ -147,7 +147,7 @@ export default function ServicesPage() {
         <div className="relative site-container">
           <FadeIn direction="up">
             <div className="max-w-xl xxxl:max-w-2xl xl4:max-w-3xl space-y-6 xxxl:space-y-8 xl3:space-y-9 xl4:space-y-10">
-              <SectionLabel>Our Services</SectionLabel>
+              <SectionLabel>My Services</SectionLabel>
               <h1 className="font-display text-display-xl xxl:text-[3.8rem] xxxl:text-display-xxl xl3:text-[4.4rem] xl4:text-[5rem] text-white font-bold leading-[1.05]">
                 Everything you need to{" "}
                 <span className="text-gradient">ship great software</span>
@@ -201,7 +201,7 @@ export default function ServicesPage() {
                     </p>
                     <div>
                       <p className="text-2xs xxxl:text-[0.875rem] font-mono text-teal uppercase tracking-widest mb-4 xxxl:mb-5 xl4:mb-6">
-                        What we deliver
+                        What I deliver
                       </p>
                       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 xxxl:gap-x-8 xxxl:gap-y-4">
                         {service.deliverables.map((d) => (
@@ -228,9 +228,9 @@ export default function ServicesPage() {
         <div className="site-container">
           <FadeIn direction="up">
             <div className="mb-16 max-w-xl space-y-3 xxxl:space-y-5">
-              <SectionLabel>How We Work</SectionLabel>
+              <SectionLabel>How I Work</SectionLabel>
               <h2 className="font-display text-display-md xxxl:text-[2.3rem] xl3:text-[2.5rem] xl4:text-[2.8rem] text-white font-bold">
-                Our process
+                My process
               </h2>
             </div>
           </FadeIn>
