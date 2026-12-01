@@ -54,8 +54,8 @@ export function Hero() {
 
           <FadeIn delay={500}>
             <p className="max-w-[35rem] xxxl:max-w-[41rem] xl3:max-w-[43rem] xl4:max-w-[49rem] text-slate-light font-light text-[clamp(1rem,1.5vw,1.125rem)] xxxl:text-[1.3rem] xl3:text-[1.37rem] xl4:text-[1.6rem] leading-relaxed mb-10">
-              Hi, I'm Ifeanyi. I design and build high-performance web apps,
-              dashboards, and digital products, from first idea to launch.
+              Hi, I'm Ifeanyi Iheme. I design and build high-performance web
+              apps, dashboards, and digital products, from first idea to launch.
             </p>
           </FadeIn>
 
