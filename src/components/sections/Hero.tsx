@@ -62,12 +62,7 @@ export function Hero() {
           <FadeIn delay={650}>
             <div className="flex flex-wrap items-center gap-4 mb-14">
               <Magnetic>
-                <Button
-                  href="/projects"
-                  size="lg"
-                  variant="primary"
-                  className="lowercase"
-                >
+                <Button href="/projects" size="lg" variant="primary">
                   View My Work <FiArrowRight size={16} />
                 </Button>
               </Magnetic>
